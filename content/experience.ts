@@ -36,17 +36,8 @@ export const experience: Experience[] = [
     organization: "FIRST LEGO League",
     years: "2024 to present",
     lines: [
-      "Mentored 10+ students in grades 3 to 8 in robot design, construction, and SPIKE Prime programming.",
+      "Mentored 30+ students in grades 3 to 8 in robot design, construction, and SPIKE Prime programming.",
       "Served as field coordinator and referee at North Carolina competitions involving 75+ teams and 600+ students.",
-    ],
-  },
-  {
-    role: "Volunteer Math Tutor",
-    organization: "ESSAM, with Dr. Harold Reiter (UNC Charlotte)",
-    years: "2023 to present",
-    lines: [
-      "Tutored 50+ elementary and middle school students in AMC 8 competition mathematics.",
-      "Provided year-long, one-on-one tutoring to a Title I student for three consecutive years.",
     ],
   },
   {
@@ -56,6 +47,15 @@ export const experience: Experience[] = [
     lines: [
       "Led robotics demonstrations and outreach reaching 120+ community members through events with Wallace Pruitt Recreation Center, LPL Financial, and Big Brothers Big Sisters.",
       "Advocated for STEM funding at the U.S. Capitol, meeting with six legislators from North Carolina and South Carolina.",
+    ],
+  },
+  {
+    role: "Volunteer Math Tutor",
+    organization: "ESSAM, with Dr. Harold Reiter (UNC Charlotte)",
+    years: "2023 to 2025",
+    lines: [
+      "Tutored 50+ elementary and middle school students in AMC 8 competition mathematics.",
+      "Provided year-long, one-on-one tutoring to a Title I student for three consecutive years.",
     ],
   },
   {
@@ -79,7 +79,7 @@ export const experience: Experience[] = [
     lines: ["Selected through teacher nomination to organize school events, host campus tours, and welcome incoming families."],
   },
   {
-    role: "Volunteer, Loans Product Team",
+    role: "Intern, Loans Product Team",
     organization: "BlackBuck (Zinka Logistics), Bangalore",
     years: "Summer 2024",
     lines: [
